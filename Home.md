@@ -1,5 +1,7 @@
 # noah — Wiki
 
+[Deutsch](Home) · [English (short version)](English)
+
 Servermanager für **ARK: Survival Ascended** auf Linux. Start, Stop, Updates, Mods, Backups,
 Einstellungen und Spielerverwaltung — bedient im **Browser**.
 
@@ -30,6 +32,7 @@ Der erste Start lädt rund 12,4 GB Serverdateien pro Instanz.
 | [Mods](Mods) | Suche über CurseForge, API-Key, die 50-Treffer-Grenze |
 | [Zugriff und Sicherheit](Zugriff-und-Sicherheit) | Token, SSH-Tunnel, HTTPS, was der Token bedeutet |
 | [Fehlersuche](Fehlersuche) | Bekannte Stolperfallen und was sie bedeuten |
+| [English (short version)](English) | Everything essential on one page, in English |
 
 ## Was noah ist — und was nicht
 
