@@ -3,9 +3,10 @@
 Server manager for **ARK: Survival Ascended** on Linux: start, stop, updates, mods, backups,
 settings and player management — used in a **browser**.
 
-> **Not an app, no installer for Windows or macOS.** noah runs as a service on the Linux server.
-> You open it in a browser — from your PC, laptop, tablet or phone, on your LAN or over VPN.
-> Nothing to download: just an address with a token.
+> **Not an app for your PC — no Windows or macOS program.** noah runs as a service on the Linux
+> server and is used in a browser: from your PC, laptop, tablet or phone, on your LAN or over VPN.
+> You install it on the server **once**; after that there is nothing to download and no program to
+> launch — just the address with a token.
 
 ## Quick start
 
