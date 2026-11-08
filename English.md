@@ -23,6 +23,10 @@ The first start downloads about 12.4 GB of server files per instance.
 Requirements: Linux, Python ≥ 3.10, Wine (ASA has no native Linux build), `curl`, `tar`.
 On servers install as a dedicated user: `sudo ./install.sh --user noah`.
 
+**Tested** (as of 8 November 2026, each with a running ARK ASA server): Ubuntu LTS 24.04.5
+(Python 3.12.3, Wine 9.0) and Arch Linux / CachyOS (Python 3.14.9, Wine 11.21). Debian, Fedora and
+openSUSE are supported by the installer too, but untested. 64-bit Wine is required.
+
 ## What it does
 
 | Area | Function |

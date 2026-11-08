@@ -10,6 +10,16 @@ noah läuft **auf dem Linux-Server**, auf dem später auch die ARK-Server laufen
 - `curl` und `tar`
 - Platz: rund 12,4 GB pro Instanz, plus Platz für Backups und Snapshots
 
+**Getestet** (Stand 8. November 2026, jeweils mit laufendem ARK-ASA-Server):
+
+| System | Version | Umgebung |
+|---|---|---|
+| Ubuntu LTS | 24.04.5 | Python 3.12.3, Wine 9.0 |
+| Arch Linux (CachyOS) | aktuell | Python 3.14.9, Wine 11.21 |
+
+Debian, Fedora und openSUSE unterstützt der Installer ebenfalls (`apt`, `dnf`, `zypper`), dort ist
+noah aber noch nicht durchgetestet. Nötig ist 64-Bit-Wine (der ARK-Server ist ein Windows-Build).
+
 Der Installer prüft das mit `./install.sh --check` und installiert fehlende Pakete auf Wunsch
 (`pacman`, `apt`, `dnf`, `zypper`). SteamCMD lädt er selbst nach. Root-Rechte braucht nur das
 Nachinstallieren von Wine.
