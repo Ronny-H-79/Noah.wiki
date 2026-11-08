@@ -22,11 +22,11 @@ noah url                 # fertige Adresse inklusive Token
 
 Der erste Start lädt rund 12,4 GB Serverdateien pro Instanz.
 
-[![Ubuntu 24.04](https://img.shields.io/badge/Ubuntu_24.04-getestet-E95420?logo=ubuntu&logoColor=white)](Installation)
-[![Arch](https://img.shields.io/badge/Arch-getestet-1793D1?logo=archlinux&logoColor=white)](Installation)
-[![Debian](https://img.shields.io/badge/Debian-unterst%C3%BCtzt-A81D33?logo=debian&logoColor=white)](Installation)
-[![Fedora](https://img.shields.io/badge/Fedora-unterst%C3%BCtzt-51A2DA?logo=fedora&logoColor=white)](Installation)
-[![openSUSE](https://img.shields.io/badge/openSUSE-unterst%C3%BCtzt-73BA25?logo=opensuse&logoColor=white)](Installation)
+[![Ubuntu 24.04](https://raw.githubusercontent.com/Ronny-H-79/Noah/main/docs/badges/ubuntu.svg)](Installation)
+[![Arch](https://raw.githubusercontent.com/Ronny-H-79/Noah/main/docs/badges/arch.svg)](Installation)
+[![Debian](https://raw.githubusercontent.com/Ronny-H-79/Noah/main/docs/badges/debian.svg)](Installation)
+[![Fedora](https://raw.githubusercontent.com/Ronny-H-79/Noah/main/docs/badges/fedora.svg)](Installation)
+[![openSUSE](https://raw.githubusercontent.com/Ronny-H-79/Noah/main/docs/badges/opensuse.svg)](Installation)
 
 ## Seiten
 
